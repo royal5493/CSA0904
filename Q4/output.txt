@@ -1,0 +1,4 @@
+﻿Patient[PAT-101, Ramesh Kumar, age=65, phone=9876543210]
+Patient[PAT-102, Anitha Devi, age=29, phone=N/A]
+Appt[APT-001 | Token #1 | Ramesh Kumar with Dr. Kavitha (General Medicine) at 2026-12-23T09:30]
+Bill[BILL-001 | Patient=Ramesh Kumar | Base=Rs.300.00 | Discount=Rs.60.0000 | Net=Rs.240.0000 | Paid=true]

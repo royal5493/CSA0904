@@ -1,0 +1,11 @@
+﻿=== Sample Patient Record ===
+ID: PAT-2026-001 | Age: 68 | Slot: 2026-12-23T10:30 | Token: 101 | Fee: Rs.250.00 | Paid: true
+
+=== Jagged Array: Doctor Schedules & Waiting Lists ===
+Dr. Kavitha (General) -> Slots: [09:00, 09:30, 10:00, 10:30] | Waiting (2): PAT-2026-001, PAT-2026-004
+Dr. Arvind (Cardiology) -> Slots: [10:00, 11:00] | Waiting (1): PAT-2026-002
+Dr. Meena (Pediatrics) -> Slots: [09:15, 09:45, 10:15] | Waiting (3): PAT-2026-003, PAT-2026-005, PAT-2026-006
+
+=== Precision Risk Demonstration ===
+double 0.1 + 0.2 = 0.30000000000000004
+BigDecimal 0.1 + 0.2 = 0.3

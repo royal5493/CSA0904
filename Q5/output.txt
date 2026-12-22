@@ -1,0 +1,5 @@
+﻿Token #1 -> Lakshmi (PAT-01)
+Token #2 -> Suresh (PAT-02)
+Total Registered Patients (static): 2
+r1 set to null -> original PAT-01 object is now eligible for Garbage Collection.
+After daily reset: Token #1 -> Meera (PAT-03)
