@@ -1,0 +1,5 @@
+﻿Booked APT-001 successfully. Total bookings: 1
+[REJECTED - blank ID] Patient ID cannot be blank
+[REJECTED - invalid age] Invalid age: -5 (allowed: 0..120)
+[REJECTED - negative fee] Consultation fee cannot be negative: -100
+[REJECTED - conflicting slot] Conflicting appointment: Dr. Priya already booked at 2026-12-24T10:00

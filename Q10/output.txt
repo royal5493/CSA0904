@@ -1,0 +1,25 @@
+﻿=== PHASE 1: STANDARD SYSTEM TEST CASES ===
+  [Notify 9876543210] Hello Karthik, your token #1 is confirmed.
+  [Notify 9876543211] Hello Lakshmi, your token #2 is confirmed.
+  [Notify 9876543212] Hello Ramesh, your token #3 is confirmed.
+
+=== QUEUE DISPATCH ORDER (Priority -> Token) ===
+Served -> BILL-1 | Token #3 | Ramesh [Emergency(RED)] | Dr. Arvind | Mode: In-Person | Policy: Standard Policy | Net: Rs.700.00
+Served -> BILL-2 | Token #2 | Lakshmi [Appointment] | Dr. Kavitha | Mode: In-Person | Policy: Standard Policy | Net: Rs.240.00
+Served -> BILL-3 | Token #1 | Karthik [Walk-In] | Dr. Kavitha | Mode: In-Person | Policy: Standard Policy | Net: Rs.300.00
+
+=== PHASE 2: EXTENSION (TELE-CONSULTATION + 50% SUBSIDISED FEE POLICY) ===
+  [Notify 9876543213] Tele-consultation token #4 confirmed on VStudy-TeleMed: https://telemed.saveetha.edu/room/404
+Served -> BILL-4 | Token #4 | Meenakshi [Appointment] | Dr. Arvind | Mode: Tele-Consultation (VStudy-TeleMed) | Policy: Subsidised Policy (50% off eligible) | Net: Rs.170.00
+
+=== PHASE 3: INVALID & BOUNDARY INPUT VERIFICATION ===
+[PASS] Blank ID rejected: Patient ID cannot be blank
+[PASS] Age > 120 rejected: Age must be 0..120
+[PASS] Slot conflict rejected: Slot conflict: Dr. Kavitha is already booked at 2026-12-23T09:00
+[PASS] Non-HTTPS tele-link rejected: Tele-consultation requires a valid HTTPS meeting link
+
+=== DAILY HEALTH-CENTRE SUMMARY ===
+Registered Patients : 4
+Total Appointments  : 4
+Bills Generated     : 4
+Total Revenue       : Rs.1410.00
