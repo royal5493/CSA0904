@@ -1,0 +1,14 @@
+﻿Creating WalkInPatient:
+  [BasePatient constructor] Initializing Karthik
+  [WalkInPatient constructor] Arrival: 09:10
+Creating AppointmentPatient:
+  [BasePatient constructor] Initializing Sarada
+  [AppointmentPatient constructor] Slot: 09:30
+Creating EmergencyPatient:
+  [BasePatient constructor] Initializing Vijay
+  [EmergencyPatient constructor] Triage: RED-CHEST-PAIN
+
+=== Patient Hierarchy Summary ===
+Karthik | Walk-In (09:10) | Priority=3
+Sarada | Appointment (09:30) | Priority=1
+Vijay | Emergency [RED-CHEST-PAIN] | Priority=0

@@ -1,0 +1,7 @@
+﻿=== Runtime Polymorphism (Parent-Type Array) ===
+Arun (PolyPatient) -> Priority: 3 | Fee (base 300): Rs.300.00 | Fee+Lab(150): Rs.450.00
+Vasantha (PolyAppointmentPatient) -> Priority: 1 | Fee (base 300): Rs.228.00 | Fee+Lab(150): Rs.378.00
+Deepak (PolyEmergencyPatient) -> Priority: 0 | Fee (base 300): Rs.500.00 | Fee+Lab(150): Rs.650.00
+
+equals() check (same ID PAT-01): true
+hashCode() match: true

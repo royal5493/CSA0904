@@ -1,0 +1,3 @@
+﻿Contact valid (9876543210): true
+[SMS to 9876543210] Reminder for Radha: Your visit is scheduled at 10:00 AM
+Mode: Scheduled Appointment | Priority: 1 | Payable: Rs.320.00
