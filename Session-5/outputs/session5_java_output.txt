@@ -1,0 +1,41 @@
+PS C:\CSA0904\Session-5> java Exp9_SieveOfEratosthenes
+=== Lab Exp 9: Sieve of Eratosthenes ===
+Primes in [1, 50] (15 found):
+  2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47
+Primes in [50, 100] (10 found):
+  53, 59, 61, 67, 71, 73, 79, 83, 89, 97
+
+PS C:\CSA0904\Session-5> java Exp10_PalindromeNumber
+=== Lab Exp 10: Palindrome Number (No String Conversion) ===
+     121 -> Palindrome
+   12321 -> Palindrome
+    1234 -> Not a Palindrome
+       0 -> Palindrome
+    1001 -> Palindrome
+    -121 -> Not a Palindrome
+   98789 -> Palindrome
+
+PS C:\CSA0904\Session-5> java PatternPuzzleDemo
+=== Session 5 MILA Activity: Pattern Coding Puzzle ===
+1. Star Pyramid (rows=5):
+    *
+   ***
+  *****
+ *******
+*********
+
+2. Floyd's Triangle (rows=5):
+  1
+  2  3
+  4  5  6
+  7  8  9 10
+ 11 12 13 14 15
+
+3. Diamond Pattern (half-height=4):
+   *
+  ***
+ *****
+*******
+ *****
+  ***
+   *
